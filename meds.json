@@ -2,5 +2,69 @@
   "topic": "dawa-09ec652fe747838263",
   "timezone": "Asia/Riyadh",
   "graceMinutes": 30,
-  "meds": []
+  "meds": [
+    {
+      "id": "pantozol",
+      "name": "Pantozol",
+      "dose": "",
+      "time": "07:00",
+      "note": ""
+    },
+    {
+      "id": "nose-am",
+      "name": "Nose spray",
+      "dose": "",
+      "time": "10:00",
+      "note": "1st of 2"
+    },
+    {
+      "id": "nose-pm",
+      "name": "Nose spray",
+      "dose": "",
+      "time": "15:00",
+      "note": "2nd of 2"
+    },
+    {
+      "id": "inhaler",
+      "name": "Mouth inhaler",
+      "dose": "",
+      "time": "18:00",
+      "note": ""
+    },
+    {
+      "id": "aspirin",
+      "name": "Aspirin",
+      "dose": "",
+      "time": "18:30",
+      "note": ""
+    },
+    {
+      "id": "plavix",
+      "name": "Plavix",
+      "dose": "",
+      "time": "18:30",
+      "note": ""
+    },
+    {
+      "id": "livazo",
+      "name": "Livazo",
+      "dose": "",
+      "time": "20:30",
+      "note": ""
+    },
+    {
+      "id": "dementile",
+      "name": "Dementile",
+      "dose": "",
+      "time": "20:30",
+      "note": ""
+    },
+    {
+      "id": "magnesium",
+      "name": "Magnesium",
+      "dose": "",
+      "time": "20:30",
+      "note": ""
+    }
+  ]
 }
